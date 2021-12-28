@@ -1,0 +1,1 @@
+The public library is the place where new players get help. If you right-click the Librarian, a GUI menu will open which will be helpful for you!
